@@ -8,8 +8,8 @@ web
 
 ## Users
 
+- **Existing OCI teams:** people already running on OCI, who want small, tested, versioned modules instead of writing their own.
 - **AWS users moving to OCI:** teams who already know terraform-aws-modules (`vpc`, `ec2-instance`, `eks`) and want the same interfaces on Oracle Cloud Infrastructure.
-- **Existing OCI teams:** people already running on OCI, evaluating these modules against Oracle's own oracle-terraform-modules or writing their own.
 - **OpenTofu users:** people who need modules that work on OpenTofu as well as Terraform.
 - **Contributors:** engineers who might open PRs or help build new modules.
 
@@ -21,9 +21,9 @@ terraform-oci-modules is a GitHub organization publishing Terraform/OpenTofu mod
 
 ## Positioning
 
-- **AWS-familiar interfaces:** each module copies the variable names and file layout of its terraform-aws-modules counterpart (vpc to vcn, ec2-instance to compute-instance, eks to oke), and documents where OCI differs (for example `docs/feature_parity.md` in vcn).
 - **Small, composable modules:** one focused module per service, wired together through inputs and outputs, not one large landing-zone module.
 - **Release discipline:** semantic versioning with changelogs, a tested Terraform version floor (>= 1.7), and released tags are never rewritten.
+- **Familiar where it helps:** interfaces follow terraform-aws-modules wherever the concepts match, which helps teams coming from AWS. This is a secondary point, mentioned in a "Coming from AWS" section near the end of each README and one line on the org page, never as the headline. Oracle's own modules are referenced the same way, under "Other OCI modules".
 
 ## Operating Context
 
@@ -56,7 +56,7 @@ Visitors arrive on github.com (org page, repo pages, shared links showing social
 
 ## Product Principles
 
-1. **Familiar first:** an AWS module user should recognize the interface before reading the docs.
-2. **Small pieces, clear seams:** each module does one service well and composes through inputs and outputs.
-3. **Trustworthy releases:** versions, changelogs and tags are stable, and claims on the page match what is released.
+1. **Small pieces, clear seams:** each module does one service well and composes through inputs and outputs.
+2. **Trustworthy releases:** versions, changelogs and tags are stable, and claims on the page match what is released.
+3. **Familiar where it helps:** AWS users should recognize the interface, but the project stands on its own; the AWS link is a note, not the pitch.
 4. **Independent and honest:** never imply Oracle or HashiCorp endorsement, and never borrow their brand.
