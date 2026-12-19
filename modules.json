@@ -33,6 +33,7 @@
       "icon": "network",
       "registry": true,
       "cargo": "VCN, subnets, gateways, route tables, security lists, flow logs",
+      "description": "Terraform and OpenTofu module for OCI Virtual Cloud Network (VCN): subnets, gateways, route tables, security lists, flow logs",
       "topics": [
         "networking",
         "vcn",
@@ -46,6 +47,7 @@
       "icon": "cpu",
       "registry": true,
       "cargo": "Compute instances, boot volumes, secondary VNICs",
+      "description": "Terraform and OpenTofu module for OCI Compute instances: boot volumes, secondary VNICs",
       "topics": [
         "compute",
         "compute-instance",
@@ -58,6 +60,7 @@
       "icon": "packages",
       "registry": true,
       "cargo": "OKE clusters, node pools, virtual node pools, add-ons",
+      "description": "Terraform and OpenTofu module for OCI Kubernetes Engine (OKE): clusters, node pools, virtual node pools, add-ons",
       "topics": [
         "kubernetes",
         "oke",
@@ -70,6 +73,7 @@
       "icon": "arrows-split",
       "registry": true,
       "cargo": "Load Balancer and Network Load Balancer",
+      "description": "Terraform and OpenTofu module for OCI Load Balancer and Network Load Balancer",
       "topics": [
         "networking",
         "load-balancer",
@@ -82,6 +86,7 @@
       "icon": "shield-lock",
       "registry": true,
       "cargo": "Compartments, groups, dynamic groups, policies",
+      "description": "Terraform and OpenTofu module for OCI IAM: compartments, groups, dynamic groups, policies",
       "topics": [
         "security",
         "iam",
@@ -95,6 +100,7 @@
       "icon": "lock-square-rounded",
       "registry": true,
       "cargo": "Vaults and KMS keys",
+      "description": "Terraform and OpenTofu module for OCI Vault: vaults and KMS keys",
       "topics": [
         "security",
         "vault",
@@ -108,6 +114,7 @@
       "icon": "key",
       "registry": true,
       "cargo": "Vault secrets",
+      "description": "Terraform and OpenTofu module for OCI Vault secrets",
       "topics": [
         "security",
         "secrets",
@@ -120,6 +127,7 @@
       "icon": "bucket",
       "registry": true,
       "cargo": "Object Storage buckets",
+      "description": "Terraform and OpenTofu module for OCI Object Storage buckets",
       "topics": [
         "storage",
         "object-storage",

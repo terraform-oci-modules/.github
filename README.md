@@ -25,10 +25,10 @@ Crimson is a cool blue-red, deliberately not Oracle's warm orange-red, and the O
 
 ## Adding a module
 
-1. Add an entry to `modules.json` (kind, Tabler icon, registry status, description, topics).
+1. Add an entry to `modules.json` (kind, Tabler icon, registry status, short `cargo` line for the profile, repo `description`, topics).
 2. If its icon is new, copy the Tabler outline SVG into `tools/third_party/tabler-icons/`.
 3. Regenerate, then commit `assets/`, `profile/README.md` and `modules.json` together.
-4. Run `tools/repo-settings.py` to see the new repo's topics and homepage, then `tools/repo-settings.py --apply`.
+4. Run `tools/repo-settings.py` to see what the new repo needs, then `tools/repo-settings.py --apply`.
 
 ## Regenerating
 
@@ -50,5 +50,10 @@ Things GitHub only accepts through its web settings, so they are done by hand:
 
 Done from the command line:
 
-- **Topics and homepages:** `tools/repo-settings.py` (dry run), then `tools/repo-settings.py --apply`.
+- **Repository settings:** `tools/repo-settings.py` (dry run), then `tools/repo-settings.py --apply`. It keeps every repo on one standard:
+  - description, homepage and topics from `modules.json`
+  - squash merge only, commit title from the PR title (semantic-release reads it), branches deleted after merge
+  - issues on; wiki, projects and discussions off
+  - secret scanning with push protection, Dependabot alerts and security updates, private vulnerability reporting
+  - a `main` ruleset: pull request required (no approvals), linear history, the `Max TF pre-commit` check, no force push or deletion; repository admins can bypass, so the release workflow can push its CHANGELOG commit
 - **This profile:** push this repo as `terraform-oci-modules/.github`; GitHub shows `profile/README.md` on the organization page once it is public.
