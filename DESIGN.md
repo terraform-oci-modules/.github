@@ -1,16 +1,20 @@
 ---
 name: terraform-oci-modules
-description: The familiar GitHub organization page done with care, a small mark, the name, one sentence and the module list.
+description: The familiar GitHub organization page done with care, one crimson banner, a short intro and plain module lists.
 colors:
   crimson: "#9e1b32"
   ochre-accent: "#e0a526"
   stencil-light: "#f4f2ec"
-  graphite-badge: "#48505a"
   card-paper: "#ffffff"
   card-ink: "#1f2328"
   card-muted: "#59636e"
   card-rule: "#d1d9e0"
 typography:
+  banner-line:
+    fontFamily: "Barlow"
+    fontSize: "52px"
+    fontWeight: 700
+    letterSpacing: "-0.01em"
   card-title:
     fontFamily: "Barlow"
     fontSize: "84px"
@@ -25,35 +29,32 @@ typography:
     fontFamily: "Barlow"
     fontSize: "26px"
     fontWeight: 500
-  chip-label:
-    fontFamily: "Barlow"
-    fontSize: "17px"
-    fontWeight: 700
 rounded:
+  banner: "16px"
+  banner-tile: "13px"
   tile: "14px"
   block: "2px"
-  chip: "10px"
 spacing:
+  banner-margin: "64px"
+  banner-tile-pitch: "76px"
   card-margin: "96px"
-  chip-padding: "16px"
 components:
+  banner:
+    backgroundColor: "{colors.crimson}"
+    textColor: "{colors.stencil-light}"
+    typography: "{typography.banner-line}"
+    rounded: "{rounded.banner}"
+    width: "1280px"
+    height: "260px"
+  banner-icon:
+    rounded: "{rounded.banner-tile}"
+    size: "60px"
   mark:
     backgroundColor: "{colors.crimson}"
     rounded: "{rounded.tile}"
-    size: "88px"
   icon-tile:
     backgroundColor: "{colors.crimson}"
     rounded: "{rounded.tile}"
-    size: "20px"
-  module-chip:
-    backgroundColor: "{colors.crimson}"
-    textColor: "{colors.stencil-light}"
-    typography: "{typography.chip-label}"
-    rounded: "{rounded.chip}"
-    padding: "{spacing.chip-padding}"
-    height: "40px"
-  release-badge:
-    backgroundColor: "{colors.graphite-badge}"
   social-card:
     backgroundColor: "{colors.card-paper}"
     textColor: "{colors.card-ink}"
@@ -67,69 +68,66 @@ components:
 
 **Creative North Star: "The Usual, Done With Care"**
 
-The organization page is plain GitHub Markdown. GitHub's own chrome, type and colors carry the page; the project draws only four things: one mark, one module chip and one small icon tile per module, and the social preview cards. Everything is generated in code by `tools/generate.py` from `modules.json`. There is no banner, no illustration, no animation and no marketing block.
-
-The page reads top to bottom: centered mark, the org name as H1, a one-line pitch, a jump row (Modules, Usage), a short intro, the generated module section (a heading per kind with that kind's linked chips, then one fold-out with the details), a usage HCL block, then a small disclaimer.
+The organization page is plain GitHub Markdown. GitHub's org header already shows the avatar and the name, so the README does not repeat them: it opens with one crimson banner, then a short intro, then the module lists, a usage HCL block and a small disclaimer. GitHub's own chrome, type and colors carry everything below the banner. Every graphic is generated in code by `tools/generate.py` from `modules.json`; there is no animation and no marketing block.
 
 **Key Characteristics:**
-- GitHub-native layout and type; no custom CSS is possible and none is imitated.
-- One mark: a square letter O of eight blocks on a crimson tile, the top-right block ochre.
-- One family: every module chip and icon tile has the same crimson ground; kinds are only headings.
+- One banner, then GitHub-native Markdown; no custom CSS is possible and none is imitated.
+- Module lists are plain text: no icons, chips or badges on the page.
+- One family: the logo, the banner and every icon tile share the same crimson ground.
 - Every graphic drawn in code; Tabler icons (MIT) are the only third-party art.
 
 ## Colors
 
-One crimson, one ochre accent, and graphite; everything else on the page is GitHub's own color.
+One crimson, one ochre accent; everything else on the page is GitHub's own color.
 
 ### Primary
-- **Crimson** (#9e1b32): the logo tile, every module chip and every module icon tile, on the page and on social cards. A cool blue-red, chosen to stay distinct from Oracle's warm orange-red.
+- **Crimson** (#9e1b32): the banner, the logo tile and every module icon tile. A cool blue-red, chosen to stay distinct from Oracle's warm orange-red.
 - **Ochre** (#e0a526): the top-right block of the logo, nothing else.
 
 ### Neutral
-- **Stencil Light** (#f4f2ec): the logo's blocks, the Tabler strokes on chips and tiles, and chip labels.
-- **Graphite** (#48505a): shields.io release badges (`?label=&color=48505a`).
+- **Stencil Light** (#f4f2ec): banner text and glyphs, the logo's blocks, the Tabler strokes on icon tiles.
+- **Banner tile wash**: white at 14% opacity behind each banner glyph.
 - **Card Ink / Muted / Rule** (#1f2328, #59636e, #d1d9e0) on white: social cards only, matching GitHub's light text colors.
 
 ### Named Rules
-**The One Family Rule.** Every chip and tile is crimson with #f4f2ec strokes and labels; module kinds are headings in `modules.json`, never colors, and a new kind adds no new color.
+**The One Family Rule.** Every drawn ground is crimson with #f4f2ec strokes and text; module kinds are headings in `modules.json`, never colors, and a new kind adds no new color.
 
 **The Logo Owns Ochre Rule.** #e0a526 is the logo's top-right block and appears nowhere else.
 
 ## Typography
 
-**Page type:** GitHub's own system stack, unstyled. Hierarchy comes from Markdown (H1 name, H2 sections, H3 kinds above the chips, H4 kinds inside the fold-out, bold repo links, `<sub>` disclaimer).
+**Page type:** GitHub's own system stack, unstyled. Hierarchy comes from Markdown (H2 sections, H3 kinds, bold repo links, `<sub>` disclaimer).
 
-**Drawn type:** Barlow 500 and 700 (SIL OFL, `tools/fonts/`), converted to outlines inside generated SVGs, used only on module chips and social cards.
+**Drawn type:** Barlow 500 and 700 (SIL OFL, `tools/fonts/`), converted to outlines inside generated SVGs, used only on the banner and social cards.
 
-- **Chip label** (700, 17px, #f4f2ec): the short module name, such as `vcn`.
-
-### Hierarchy (social cards)
-- **Title** (700, 84px fit-to-width, -0.01em): repo name.
-- **Body** (500, 36px, 48px leading, wrapped): module description in muted ink.
-- **Footer** (500, 26px): `terraform-oci-modules · Terraform & OpenTofu · Oracle Cloud Infrastructure`.
+### Hierarchy (drawn)
+- **Banner line** (700, up to 52px fit-to-width, -0.01em): "Terraform and OpenTofu modules for OCI".
+- **Card title** (700, 84px fit-to-width, -0.01em): repo name.
+- **Card body** (500, 36px, 48px leading, wrapped): module description in muted ink.
+- **Card footer** (500, 26px): `terraform-oci-modules · Terraform & OpenTofu · Oracle Cloud Infrastructure`.
 
 ## Layout
 
-Page: GitHub's single column. The head block (mark 88px, H1, pitch, jump row) is centered with `align="center"`; everything after is left-aligned Markdown. The module section has a `###` heading per kind, then a paragraph of that kind's chips, each linked to its repo and shown at height 40. Below all kinds sits one `<details>` fold-out, "What each module manages, its latest release and registry status", holding a `####` list per kind. Fold-out entries are list items: 20px icon tile and release badge (both `align="absmiddle"`), bold repo link, `· Registry` link or `· GitHub only for now`, then a hard line break and the one-line description.
+Page: GitHub's single column. The banner is the first line, shown at width 100% with alt text carrying the full pitch. Then the intro paragraphs, `## Modules` with a `###` heading per kind and a plain list (bold linked repo name, colon, description), `## Usage`, and the disclaimer under a rule. The module section between `<!-- modules:start -->` and `<!-- modules:end -->` is generated.
+
+Banner (1280x260): 64px left margin; the line's baseline at y 104; module icons in a row from x 64, y 150, one per module in `modules.json` order, 76px pitch.
 
 Social card (1280x640): 96px margins; logo 104px at top-left, crimson module tile 112px at top-right; title baseline 360, description from 430, a 2px rule at y 524, footer at 572.
 
 ## Elevation & Depth
 
-Flat. No shadows, gradients or layering anywhere.
+Flat. No shadows or gradients; the banner's translucent icon tiles are the only layering.
 
 ## Shapes
 
-Rounded squares throughout, all at the same proportion: tokens are given at the 64px master, so tile corners are 14/64 of the side (rx 14 at 64, 24 at 112); logo blocks are 10 units on a 12-unit grid (x/y 15, 27, 39) with rx 2. The O is square blocks, never a ring. Module chips are rounded rectangles in the same family (height 40, rx 10). The avatar is the mark at 512 with square corners, because GitHub crops it to a circle. Icons are Tabler outline glyphs at stroke 2, round caps and joins, scaled to 36/64 of the tile.
+Rounded squares throughout at about the same proportion: tile corners 14/64 of the side (rx 14 at 64, 24 at 112), banner icon tiles rx 13 at 60, the banner itself rx 16. Logo blocks are 10 units on a 12-unit grid (x/y 15, 27, 39) with rx 2; the O is square blocks, never a ring. The avatar is the mark at 512 with square corners, because GitHub crops it to a circle. Icons are Tabler outline glyphs at stroke 2, round caps and joins.
 
 ## Components
 
-- **Mark** (`assets/logo.svg`): crimson tile, eight #f4f2ec blocks forming a square letter O, the top-right block ochre. Shown at 88px with empty alt, since the H1 names the org.
-- **Icon tile** (`assets/icons/*.svg`): 64-unit crimson tile with its Tabler glyph in #f4f2ec, shown at 20px inline, empty alt.
-- **Module chip** (`assets/chips/*.svg`): the primary way to pick a module. Crimson rounded rectangle, height 40, rx 10; width is 16 + 22 (icon) + 10 + name + 16; 22px Tabler icon at x 14, y 9 and the short name in Barlow 700 17px at x 46, both #f4f2ec. It carries its own ground, so it reads in light and dark. Linked to the repo; alt text is the full repo name; width follows the name.
-- **Release badge**: shields.io `github/v/release`, empty label, graphite, `align="absmiddle"`; alt text names the repo.
-- **Details fold-out**: one `<details>` under the chips; per-kind `####` lists with icon tile, repo link, badge, Registry link or "GitHub only for now", and the description.
-- **Module section**: generated between `<!-- modules:start -->` and `<!-- modules:end -->`; never hand-edited.
+- **Banner** (`assets/banner.svg`): the one image on the page. Crimson band, the one line in #f4f2ec, and a row of 60px tiles (white at 14%) each holding a 34px Tabler glyph in #f4f2ec. It carries its own ground, so it reads in light and dark.
+- **Module list**: per kind, `- **[terraform-oci-name](repo url)**: description`. Generated, never hand-edited.
+- **Mark** (`assets/logo.svg`, `assets/avatar.svg/png`): crimson tile, eight #f4f2ec blocks forming a square letter O, the top-right block ochre. Used as the org avatar and on social cards, not in the README.
+- **Icon tile** (`assets/icons/*.svg`): 64-unit crimson tile with its Tabler glyph in #f4f2ec; used on social cards.
 - **Social card** (`assets/social/*.svg` and PNG): white ground, crimson logo, crimson module tile, repo name, description, rule, footer line.
 
 ## Do's and Don'ts
@@ -140,7 +138,8 @@ Rounded squares throughout, all at the same proportion: tokens are given at the 
 - **Do** take new icons from Tabler (MIT), unmodified, into `tools/third_party/tabler-icons/`.
 
 ### Don't:
-- **Don't** add a banner, hero illustration, animation, badge row or marketing block.
-- **Don't** use Barlow outside module chips and social cards, and never as live page text.
+- **Don't** use more than one banner, and don't add illustrations, animation, badge rows, chips, icons in the lists or marketing blocks.
+- **Don't** repeat the avatar or the org name in the README; GitHub's header shows both.
+- **Don't** use Barlow outside the banner and social cards, and never as live page text.
 - **Don't** use Oracle or HashiCorp logos, icons, fonts or brand colors, and no AI-generated imagery.
-- **Don't** give module kinds their own colors, or use crimson or ochre for text or rules.
+- **Don't** give module kinds their own colors, or use crimson or ochre for page text or rules.

@@ -1,10 +1,4 @@
-<p align="center"><img src="../assets/logo.svg" width="88" height="88" alt=""></p>
-
-<h1 align="center">terraform-oci-modules</h1>
-
-<p align="center">Composable, tested Terraform and OpenTofu modules for Oracle Cloud Infrastructure</p>
-
-<p align="center"><a href="#modules">Modules</a> · <a href="#usage">Usage</a></p>
+<img src="../assets/banner.svg" width="100%" alt="Composable, tested Terraform and OpenTofu modules for Oracle Cloud Infrastructure">
 
 One repository per service. The interfaces follow [terraform-aws-modules](https://github.com/terraform-aws-modules): if you know `vpc`, `ec2-instance` or `eks` there, `vcn`, `compute-instance` and `oke` here work the same way.
 
@@ -15,52 +9,23 @@ Every module ships with examples, mock-provider tests that run without an OCI ac
 <!-- modules:start -->
 ### Networking
 
-<p><a href="https://github.com/terraform-oci-modules/terraform-oci-vcn"><img src="../assets/chips/vcn.svg" height="40" alt="terraform-oci-vcn"></a> <a href="https://github.com/terraform-oci-modules/terraform-oci-load-balancer"><img src="../assets/chips/load-balancer.svg" height="40" alt="terraform-oci-load-balancer"></a></p>
+- **[terraform-oci-vcn](https://github.com/terraform-oci-modules/terraform-oci-vcn)**: VCN, subnets, gateways, route tables, security lists, flow logs
+- **[terraform-oci-load-balancer](https://github.com/terraform-oci-modules/terraform-oci-load-balancer)**: Load Balancer and Network Load Balancer
 
 ### Compute
 
-<p><a href="https://github.com/terraform-oci-modules/terraform-oci-compute-instance"><img src="../assets/chips/compute-instance.svg" height="40" alt="terraform-oci-compute-instance"></a> <a href="https://github.com/terraform-oci-modules/terraform-oci-oke"><img src="../assets/chips/oke.svg" height="40" alt="terraform-oci-oke"></a></p>
+- **[terraform-oci-compute-instance](https://github.com/terraform-oci-modules/terraform-oci-compute-instance)**: Compute instances, boot volumes, secondary VNICs
+- **[terraform-oci-oke](https://github.com/terraform-oci-modules/terraform-oci-oke)**: OKE clusters, node pools, virtual node pools, add-ons
 
 ### Security
 
-<p><a href="https://github.com/terraform-oci-modules/terraform-oci-iam"><img src="../assets/chips/iam.svg" height="40" alt="terraform-oci-iam"></a> <a href="https://github.com/terraform-oci-modules/terraform-oci-vault"><img src="../assets/chips/vault.svg" height="40" alt="terraform-oci-vault"></a> <a href="https://github.com/terraform-oci-modules/terraform-oci-secret"><img src="../assets/chips/secret.svg" height="40" alt="terraform-oci-secret"></a></p>
+- **[terraform-oci-iam](https://github.com/terraform-oci-modules/terraform-oci-iam)**: Compartments, groups, dynamic groups, policies
+- **[terraform-oci-vault](https://github.com/terraform-oci-modules/terraform-oci-vault)**: Vaults and KMS keys
+- **[terraform-oci-secret](https://github.com/terraform-oci-modules/terraform-oci-secret)**: Vault secrets
 
 ### Storage
 
-<p><a href="https://github.com/terraform-oci-modules/terraform-oci-objectstorage-bucket"><img src="../assets/chips/objectstorage-bucket.svg" height="40" alt="terraform-oci-objectstorage-bucket"></a></p>
-
-<details>
-<summary>What each module manages, its latest release and registry status</summary>
-
-#### Networking
-
-- <img align="absmiddle" src="../assets/icons/vcn.svg" width="20" height="20" alt=""> **[terraform-oci-vcn](https://github.com/terraform-oci-modules/terraform-oci-vcn)** <img align="absmiddle" alt="Latest release of terraform-oci-vcn" src="https://img.shields.io/github/v/release/terraform-oci-modules/terraform-oci-vcn?label=&color=48505a"> · [Registry](https://registry.terraform.io/modules/terraform-oci-modules/vcn/oci)  
-  VCN, subnets, gateways, route tables, security lists, flow logs
-- <img align="absmiddle" src="../assets/icons/load-balancer.svg" width="20" height="20" alt=""> **[terraform-oci-load-balancer](https://github.com/terraform-oci-modules/terraform-oci-load-balancer)** <img align="absmiddle" alt="Latest release of terraform-oci-load-balancer" src="https://img.shields.io/github/v/release/terraform-oci-modules/terraform-oci-load-balancer?label=&color=48505a"> · GitHub only for now  
-  Load Balancer and Network Load Balancer
-
-#### Compute
-
-- <img align="absmiddle" src="../assets/icons/compute-instance.svg" width="20" height="20" alt=""> **[terraform-oci-compute-instance](https://github.com/terraform-oci-modules/terraform-oci-compute-instance)** <img align="absmiddle" alt="Latest release of terraform-oci-compute-instance" src="https://img.shields.io/github/v/release/terraform-oci-modules/terraform-oci-compute-instance?label=&color=48505a"> · [Registry](https://registry.terraform.io/modules/terraform-oci-modules/compute-instance/oci)  
-  Compute instances, boot volumes, secondary VNICs
-- <img align="absmiddle" src="../assets/icons/oke.svg" width="20" height="20" alt=""> **[terraform-oci-oke](https://github.com/terraform-oci-modules/terraform-oci-oke)** <img align="absmiddle" alt="Latest release of terraform-oci-oke" src="https://img.shields.io/github/v/release/terraform-oci-modules/terraform-oci-oke?label=&color=48505a"> · [Registry](https://registry.terraform.io/modules/terraform-oci-modules/oke/oci)  
-  OKE clusters, node pools, virtual node pools, add-ons
-
-#### Security
-
-- <img align="absmiddle" src="../assets/icons/iam.svg" width="20" height="20" alt=""> **[terraform-oci-iam](https://github.com/terraform-oci-modules/terraform-oci-iam)** <img align="absmiddle" alt="Latest release of terraform-oci-iam" src="https://img.shields.io/github/v/release/terraform-oci-modules/terraform-oci-iam?label=&color=48505a"> · [Registry](https://registry.terraform.io/modules/terraform-oci-modules/iam/oci)  
-  Compartments, groups, dynamic groups, policies
-- <img align="absmiddle" src="../assets/icons/vault.svg" width="20" height="20" alt=""> **[terraform-oci-vault](https://github.com/terraform-oci-modules/terraform-oci-vault)** <img align="absmiddle" alt="Latest release of terraform-oci-vault" src="https://img.shields.io/github/v/release/terraform-oci-modules/terraform-oci-vault?label=&color=48505a"> · [Registry](https://registry.terraform.io/modules/terraform-oci-modules/vault/oci)  
-  Vaults and KMS keys
-- <img align="absmiddle" src="../assets/icons/secret.svg" width="20" height="20" alt=""> **[terraform-oci-secret](https://github.com/terraform-oci-modules/terraform-oci-secret)** <img align="absmiddle" alt="Latest release of terraform-oci-secret" src="https://img.shields.io/github/v/release/terraform-oci-modules/terraform-oci-secret?label=&color=48505a"> · [Registry](https://registry.terraform.io/modules/terraform-oci-modules/secret/oci)  
-  Vault secrets
-
-#### Storage
-
-- <img align="absmiddle" src="../assets/icons/objectstorage-bucket.svg" width="20" height="20" alt=""> **[terraform-oci-objectstorage-bucket](https://github.com/terraform-oci-modules/terraform-oci-objectstorage-bucket)** <img align="absmiddle" alt="Latest release of terraform-oci-objectstorage-bucket" src="https://img.shields.io/github/v/release/terraform-oci-modules/terraform-oci-objectstorage-bucket?label=&color=48505a"> · [Registry](https://registry.terraform.io/modules/terraform-oci-modules/objectstorage-bucket/oci)  
-  Object Storage buckets
-
-</details>
+- **[terraform-oci-objectstorage-bucket](https://github.com/terraform-oci-modules/terraform-oci-objectstorage-bucket)**: Object Storage buckets
 <!-- modules:end -->
 
 ## Usage
