@@ -1,8 +1,6 @@
 <img src="../assets/banner.svg" width="100%" alt="Composable, tested Terraform and OpenTofu modules for Oracle Cloud Infrastructure">
 
-One repository per service. The interfaces follow [terraform-aws-modules](https://github.com/terraform-aws-modules): if you know `vpc`, `ec2-instance` or `eks` there, `vcn`, `compute-instance` and `oke` here work the same way.
-
-Every module ships with examples, mock-provider tests that run without an OCI account, semantic-versioned releases and a changelog.
+One repository per OCI service, each small and focused enough to combine with the others. Every module ships with examples, mock-provider tests that run without an OCI account, semantic-versioned releases and a changelog.
 
 ## Modules
 
@@ -45,6 +43,8 @@ module "vcn" {
 ```
 
 Requires Terraform >= 1.7 (or OpenTofu) and the `oracle/oci` provider. The same `source` works with `terraform init` and `tofu init`: every module is published on the [Terraform Registry](https://registry.terraform.io/namespaces/terraform-oci-modules) and the [OpenTofu Registry](https://search.opentofu.org/), and each module's README links its page on both.
+
+Coming from AWS? The interfaces follow [terraform-aws-modules](https://github.com/terraform-aws-modules) wherever the concepts match, and each module's README has a short comparison.
 
 ---
 
