@@ -68,7 +68,7 @@
       "name": "load-balancer",
       "group": "network",
       "icon": "arrows-split",
-      "registry": false,
+      "registry": true,
       "cargo": "Load Balancer and Network Load Balancer",
       "topics": [
         "networking",
