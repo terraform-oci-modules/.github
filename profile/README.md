@@ -44,7 +44,7 @@ module "vcn" {
 }
 ```
 
-Requires Terraform >= 1.7 (or OpenTofu) and the `oracle/oci` provider.
+Requires Terraform >= 1.7 (or OpenTofu) and the `oracle/oci` provider. The same `source` works with `terraform init` and `tofu init`: every module is published on the [Terraform Registry](https://registry.terraform.io/namespaces/terraform-oci-modules) and the [OpenTofu Registry](https://search.opentofu.org/), and each module's README links its page on both.
 
 ---
 
