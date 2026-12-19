@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T04:40:03.109436+00:00",
+  "title": "Design System: terraform-oci-modules",
+  "extensions": {
+    "colorMeta": {
+      "crimson": {
+        "role": "primary",
+        "displayName": "Crimson",
+        "canonical": "#9e1b32",
+        "tonalRamp": [
+          "#37161c",
+          "#731424",
+          "#a51c34",
+          "#d72544",
+          "#e2546d",
+          "#ea8697",
+          "#f3b7c2",
+          "#f8edef"
+        ]
+      },
+      "ochre-accent": {
+        "role": "primary",
+        "displayName": "Ochre",
+        "canonical": "#e0a526",
+        "tonalRamp": [
+          "#372d15",
+          "#765611",
+          "#a97b18",
+          "#dca01f",
+          "#e6b650",
+          "#edcb83",
+          "#f5e1b6",
+          "#f8f4ed"
+        ]
+      },
+      "stencil-light": {
+        "role": "neutral",
+        "displayName": "Stencil Light",
+        "canonical": "#f4f2ec",
+        "tonalRamp": [
+          "#2c2920",
+          "#554c31",
+          "#7a6d47",
+          "#9f8e5c",
+          "#b6a880",
+          "#cbc1a5",
+          "#e0dbca",
+          "#f4f3f0"
+        ]
+      },
+      "graphite-badge": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "#48505a",
+        "tonalRamp": [
+          "#242629",
+          "#3c434b",
+          "#565f6b",
+          "#707c8c",
+          "#909aa6",
+          "#b0b7c0",
+          "#d0d5da",
+          "#f1f2f3"
+        ]
+      },
+      "card-paper": {
+        "role": "neutral",
+        "displayName": "Card Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#434343",
+          "#616161",
+          "#7e7e7e",
+          "#9b9b9b",
+          "#b8b8b8",
+          "#d5d5d5",
+          "#f2f2f2"
+        ]
+      },
+      "card-ink": {
+        "role": "neutral",
+        "displayName": "Card Ink",
+        "canonical": "#1f2328",
+        "tonalRamp": [
+          "#232629",
+          "#3b424c",
+          "#545f6d",
+          "#6e7c8e",
+          "#8e99a8",
+          "#afb7c1",
+          "#d0d5da",
+          "#f1f2f3"
+        ]
+      },
+      "card-muted": {
+        "role": "neutral",
+        "displayName": "Card Muted",
+        "canonical": "#59636e",
+        "tonalRamp": [
+          "#242629",
+          "#3c434b",
+          "#56606b",
+          "#707d8b",
+          "#909aa5",
+          "#b0b8bf",
+          "#d1d5da",
+          "#f1f2f3"
+        ]
+      },
+      "card-rule": {
+        "role": "neutral",
+        "displayName": "Card Rule",
+        "canonical": "#d1d9e0",
+        "tonalRamp": [
+          "#22272b",
+          "#364451",
+          "#4e6273",
+          "#657f96",
+          "#879cae",
+          "#aab9c6",
+          "#cdd6dd",
+          "#f1f2f4"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "card-title": {
+        "displayName": "Card title",
+        "purpose": "Repo name on social cards, fit to width from 84px."
+      },
+      "card-body": {
+        "displayName": "Card body",
+        "purpose": "Module description on social cards."
+      },
+      "card-footer": {
+        "displayName": "Card footer",
+        "purpose": "Org line under the rule on social cards."
+      },
+      "chip-label": {
+        "displayName": "Chip label",
+        "purpose": "Short module name on module chips, outlined Barlow 700."
+      }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Mark",
+      "kind": "custom",
+      "refersTo": "mark",
+      "description": "Crimson tile with a square letter O of eight blocks, the top-right block ochre; 88px centered at the top of the page.",
+      "html": "<svg class=\"ds-mark\" width=\"88\" height=\"88\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#9e1b32\"/><rect x=\"15\" y=\"15\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/><rect x=\"27\" y=\"15\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/><rect x=\"39\" y=\"15\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#e0a526\"/><rect x=\"15\" y=\"27\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/><rect x=\"39\" y=\"27\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/><rect x=\"15\" y=\"39\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/><rect x=\"27\" y=\"39\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/><rect x=\"39\" y=\"39\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/></svg>",
+      "css": ".ds-mark{display:block;}"
+    },
+    {
+      "name": "Profile head",
+      "kind": "custom",
+      "description": "Centered mark, H1 org name, one-line pitch and jump row.",
+      "html": "<div class=\"ds-head\"><svg class=\"ds-mark\" width=\"88\" height=\"88\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#9e1b32\"/><rect x=\"15\" y=\"15\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/><rect x=\"27\" y=\"15\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/><rect x=\"39\" y=\"15\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#e0a526\"/><rect x=\"15\" y=\"27\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/><rect x=\"39\" y=\"27\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/><rect x=\"15\" y=\"39\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/><rect x=\"27\" y=\"39\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/><rect x=\"39\" y=\"39\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/></svg><h1 class=\"ds-h1\">terraform-oci-modules</h1><p>Composable, tested Terraform and OpenTofu modules for Oracle Cloud Infrastructure</p><p><a class=\"ds-a\" href=\"#modules\">Modules</a> · <a class=\"ds-a\" href=\"#usage\">Usage</a></p></div>",
+      "css": ".ds-head{text-align:center;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;color:#1f2328;} .ds-head .ds-mark{margin:0 auto;} .ds-h1{font-size:2em;font-weight:600;margin:.67em 0;} .ds-a{color:#0969da;text-decoration:none;} .ds-a:hover,.ds-a:focus-visible{text-decoration:underline;} .ds-a:active{color:#0550ae;}"
+    },
+    {
+      "name": "Module chip",
+      "kind": "chip",
+      "refersTo": "module-chip",
+      "description": "Crimson rounded rectangle with Tabler icon and short module name in #f4f2ec; links to the repo, shown at height 40, reads in light and dark.",
+      "html": "<a class=\"ds-chip-link\" href=\"#\"><svg class=\"ds-chip\" xmlns=\"http://www.w3.org/2000/svg\" width=\"91\" height=\"40\" viewBox=\"0 0 91 40\" role=\"img\" aria-label=\"terraform-oci-vcn\"><rect width=\"91\" height=\"40\" rx=\"10\" fill=\"#9e1b32\"/><g transform=\"translate(14.0 9.0) scale(0.9167)\" fill=\"none\" stroke=\"#f4f2ec\" stroke-width=\"2.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9a6 6 0 1 0 12 0a6 6 0 0 0 -12 0\" /><path d=\"M12 3c1.333 .333 2 2.333 2 6s-.667 5.667 -2 6\" /><path d=\"M12 3c-1.333 .333 -2 2.333 -2 6s.667 5.667 2 6\" /><path d=\"M6 9h12\" /><path d=\"M3 20h7\" /><path d=\"M14 20h7\" /><path d=\"M10 20a2 2 0 1 0 4 0a2 2 0 0 0 -4 0\" /><path d=\"M12 15v3\" /></g><path fill=\"#f4f2ec\" d=\"M49.1 26.3 46.4 18Q46.4 17.9 46.4 17.9Q46.4 17.7 46.5 17.7H48.7Q48.9 17.7 49 17.9L50.4 23.1Q50.4 23.1 50.4 23.1Q50.5 23.1 50.5 23.1L51.9 17.9Q51.9 17.7 52.1 17.7L54.3 17.8Q54.4 17.8 54.4 17.8Q54.5 17.9 54.5 18L51.8 26.3Q51.7 26.5 51.5 26.5H49.3Q49.1 26.5 49.1 26.3ZM55.8 24.1Q55.5 23.2 55.5 22.1Q55.5 20.9 55.8 20.1Q56.2 19 57.2 18.3Q58.2 17.6 59.6 17.6Q60.9 17.6 62 18.3Q63 19 63.3 20Q63.5 20.4 63.5 20.6V20.7Q63.5 20.8 63.3 20.9L61.3 21.1H61.3Q61.1 21.1 61.1 21L61 20.7Q60.9 20.3 60.5 20Q60.1 19.7 59.5 19.7Q59 19.7 58.6 20Q58.3 20.2 58.1 20.7Q57.9 21.2 57.9 22.1Q57.9 23 58.1 23.5Q58.2 24 58.6 24.3Q59 24.6 59.5 24.6Q60.1 24.6 60.5 24.3Q60.9 24 61 23.5Q61 23.5 61 23.4Q61.1 23.4 61.1 23.4Q61.1 23.2 61.3 23.2L63.3 23.5Q63.4 23.5 63.4 23.7Q63.4 23.8 63.3 24.2Q63 25.3 61.9 26Q60.9 26.6 59.6 26.6Q58.2 26.6 57.2 26Q56.2 25.3 55.8 24.1ZM72.4 20.7V26.3Q72.4 26.4 72.4 26.4Q72.3 26.5 72.2 26.5H70.2Q70.2 26.5 70.1 26.4Q70 26.4 70 26.3V21.2Q70 20.5 69.7 20.1Q69.3 19.7 68.6 19.7Q68 19.7 67.6 20.1Q67.3 20.5 67.3 21.2V26.3Q67.3 26.4 67.2 26.4Q67.1 26.5 67 26.5H65.1Q65 26.5 64.9 26.4Q64.9 26.4 64.9 26.3V18Q64.9 17.9 64.9 17.8Q65 17.8 65.1 17.8H67Q67.1 17.8 67.2 17.8Q67.3 17.9 67.3 18V18.6Q67.3 18.6 67.3 18.6Q67.3 18.6 67.3 18.6Q68 17.6 69.4 17.6Q70.8 17.6 71.6 18.5Q72.4 19.3 72.4 20.7Z\"/></svg></a>",
+      "css": ".ds-chip-link{display:inline-block;border-radius:10px;} .ds-chip{display:block;height:40px;width:auto;} .ds-chip-link:hover .ds-chip{opacity:.9;} .ds-chip-link:focus-visible{outline:2px solid #0969da;outline-offset:2px;} .ds-chip-link:active .ds-chip{opacity:.8;}"
+    },
+    {
+      "name": "Icon tile",
+      "kind": "chip",
+      "refersTo": "icon-tile",
+      "description": "Crimson tile with a Tabler glyph in #f4f2ec, 20px inline; the same for every kind.",
+      "html": "<svg class=\"ds-icon\" width=\"20\" height=\"20\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#9e1b32\"/><g transform=\"translate(14 14) scale(1.5)\" fill=\"none\" stroke=\"#f4f2ec\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9a6 6 0 1 0 12 0a6 6 0 0 0 -12 0\"/><path d=\"M12 3c1.333 .333 2 2.333 2 6s-.667 5.667 -2 6\"/><path d=\"M12 3c-1.333 .333 -2 2.333 -2 6s.667 5.667 2 6\"/><path d=\"M6 9h12\"/><path d=\"M3 20h7\"/><path d=\"M14 20h7\"/><path d=\"M10 20a2 2 0 1 0 4 0a2 2 0 0 0 -4 0\"/><path d=\"M12 15v3\"/></g></svg>",
+      "css": ".ds-icon{vertical-align:middle;}"
+    },
+    {
+      "name": "Release badge",
+      "kind": "chip",
+      "refersTo": "release-badge",
+      "description": "shields.io release badge, empty label, graphite.",
+      "html": "<span class=\"ds-badge\">v0.8.0</span>",
+      "css": ".ds-badge{display:inline-block;background:#48505a;color:#fff;font:11px Verdana,Geneva,sans-serif;padding:3px 6px;border-radius:3px;vertical-align:middle;}"
+    },
+    {
+      "name": "Social card",
+      "kind": "card",
+      "refersTo": "social-card",
+      "description": "1280x640 repo preview, shown at half size: crimson logo, crimson module tile, repo name, description, rule, footer.",
+      "html": "<div class=\"ds-card\"><div class=\"ds-card-top\"><svg class=\"ds-mark\" width=\"52\" height=\"52\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#9e1b32\"/><rect x=\"15\" y=\"15\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/><rect x=\"27\" y=\"15\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/><rect x=\"39\" y=\"15\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#e0a526\"/><rect x=\"15\" y=\"27\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/><rect x=\"39\" y=\"27\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/><rect x=\"15\" y=\"39\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/><rect x=\"27\" y=\"39\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/><rect x=\"39\" y=\"39\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#f4f2ec\"/></svg><svg class=\"ds-icon\" width=\"56\" height=\"56\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#9e1b32\"/><g transform=\"translate(14 14) scale(1.5)\" fill=\"none\" stroke=\"#f4f2ec\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9a6 6 0 1 0 12 0a6 6 0 0 0 -12 0\"/><path d=\"M12 3c1.333 .333 2 2.333 2 6s-.667 5.667 -2 6\"/><path d=\"M12 3c-1.333 .333 -2 2.333 -2 6s.667 5.667 2 6\"/><path d=\"M6 9h12\"/><path d=\"M3 20h7\"/><path d=\"M14 20h7\"/><path d=\"M10 20a2 2 0 1 0 4 0a2 2 0 0 0 -4 0\"/><path d=\"M12 15v3\"/></g></svg></div><div class=\"ds-card-title\">terraform-oci-vcn</div><div class=\"ds-card-body\">VCN, subnets, gateways, route tables, security lists, flow logs</div><hr class=\"ds-card-rule\"><div class=\"ds-card-foot\">terraform-oci-modules · Terraform &amp; OpenTofu · Oracle Cloud Infrastructure</div></div>",
+      "css": ".ds-card{width:640px;height:320px;box-sizing:border-box;padding:48px;background:#fff;font-family:Barlow,sans-serif;border:1px solid #d1d9e0;} .ds-card-top{display:flex;justify-content:space-between;} .ds-card-title{margin-top:52px;font-weight:700;font-size:42px;letter-spacing:-.01em;color:#1f2328;} .ds-card-body{font-weight:500;font-size:18px;line-height:24px;color:#59636e;} .ds-card-rule{border:0;border-top:1px solid #d1d9e0;margin:28px 0 14px;} .ds-card-foot{font-weight:500;font-size:13px;color:#59636e;}"
+    },
+    {
+      "name": "Module section",
+      "kind": "card",
+      "description": "A heading per kind with its linked chips, then one fold-out with per-kind lists of icon tile, repo link, badge, registry status and description.",
+      "html": "<div class=\"ds-sec\"><h3 class=\"ds-h3\">Networking</h3><p><a class=\"ds-chip-link\" href=\"#\"><svg class=\"ds-chip\" xmlns=\"http://www.w3.org/2000/svg\" width=\"91\" height=\"40\" viewBox=\"0 0 91 40\" role=\"img\" aria-label=\"terraform-oci-vcn\"><rect width=\"91\" height=\"40\" rx=\"10\" fill=\"#9e1b32\"/><g transform=\"translate(14.0 9.0) scale(0.9167)\" fill=\"none\" stroke=\"#f4f2ec\" stroke-width=\"2.0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9a6 6 0 1 0 12 0a6 6 0 0 0 -12 0\" /><path d=\"M12 3c1.333 .333 2 2.333 2 6s-.667 5.667 -2 6\" /><path d=\"M12 3c-1.333 .333 -2 2.333 -2 6s.667 5.667 2 6\" /><path d=\"M6 9h12\" /><path d=\"M3 20h7\" /><path d=\"M14 20h7\" /><path d=\"M10 20a2 2 0 1 0 4 0a2 2 0 0 0 -4 0\" /><path d=\"M12 15v3\" /></g><path fill=\"#f4f2ec\" d=\"M49.1 26.3 46.4 18Q46.4 17.9 46.4 17.9Q46.4 17.7 46.5 17.7H48.7Q48.9 17.7 49 17.9L50.4 23.1Q50.4 23.1 50.4 23.1Q50.5 23.1 50.5 23.1L51.9 17.9Q51.9 17.7 52.1 17.7L54.3 17.8Q54.4 17.8 54.4 17.8Q54.5 17.9 54.5 18L51.8 26.3Q51.7 26.5 51.5 26.5H49.3Q49.1 26.5 49.1 26.3ZM55.8 24.1Q55.5 23.2 55.5 22.1Q55.5 20.9 55.8 20.1Q56.2 19 57.2 18.3Q58.2 17.6 59.6 17.6Q60.9 17.6 62 18.3Q63 19 63.3 20Q63.5 20.4 63.5 20.6V20.7Q63.5 20.8 63.3 20.9L61.3 21.1H61.3Q61.1 21.1 61.1 21L61 20.7Q60.9 20.3 60.5 20Q60.1 19.7 59.5 19.7Q59 19.7 58.6 20Q58.3 20.2 58.1 20.7Q57.9 21.2 57.9 22.1Q57.9 23 58.1 23.5Q58.2 24 58.6 24.3Q59 24.6 59.5 24.6Q60.1 24.6 60.5 24.3Q60.9 24 61 23.5Q61 23.5 61 23.4Q61.1 23.4 61.1 23.4Q61.1 23.2 61.3 23.2L63.3 23.5Q63.4 23.5 63.4 23.7Q63.4 23.8 63.3 24.2Q63 25.3 61.9 26Q60.9 26.6 59.6 26.6Q58.2 26.6 57.2 26Q56.2 25.3 55.8 24.1ZM72.4 20.7V26.3Q72.4 26.4 72.4 26.4Q72.3 26.5 72.2 26.5H70.2Q70.2 26.5 70.1 26.4Q70 26.4 70 26.3V21.2Q70 20.5 69.7 20.1Q69.3 19.7 68.6 19.7Q68 19.7 67.6 20.1Q67.3 20.5 67.3 21.2V26.3Q67.3 26.4 67.2 26.4Q67.1 26.5 67 26.5H65.1Q65 26.5 64.9 26.4Q64.9 26.4 64.9 26.3V18Q64.9 17.9 64.9 17.8Q65 17.8 65.1 17.8H67Q67.1 17.8 67.2 17.8Q67.3 17.9 67.3 18V18.6Q67.3 18.6 67.3 18.6Q67.3 18.6 67.3 18.6Q68 17.6 69.4 17.6Q70.8 17.6 71.6 18.5Q72.4 19.3 72.4 20.7Z\"/></svg></a></p><details class=\"ds-det\"><summary>What each module manages, its latest release and registry status</summary><h4>Networking</h4><ul><li><svg class=\"ds-icon\" width=\"20\" height=\"20\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#9e1b32\"/><g transform=\"translate(14 14) scale(1.5)\" fill=\"none\" stroke=\"#f4f2ec\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9a6 6 0 1 0 12 0a6 6 0 0 0 -12 0\"/><path d=\"M12 3c1.333 .333 2 2.333 2 6s-.667 5.667 -2 6\"/><path d=\"M12 3c-1.333 .333 -2 2.333 -2 6s.667 5.667 2 6\"/><path d=\"M6 9h12\"/><path d=\"M3 20h7\"/><path d=\"M14 20h7\"/><path d=\"M10 20a2 2 0 1 0 4 0a2 2 0 0 0 -4 0\"/><path d=\"M12 15v3\"/></g></svg> <strong><a class=\"ds-a\" href=\"#\">terraform-oci-vcn</a></strong> <span class=\"ds-badge\">v0.8.0</span> · <a class=\"ds-a\" href=\"#\">Registry</a><br>VCN, subnets, gateways, route tables, security lists, flow logs</li></ul></details></div>",
+      "css": ".ds-sec{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;color:#1f2328;font-size:16px;line-height:1.5;} .ds-h3{font-size:1.25em;font-weight:600;} .ds-det summary{cursor:pointer;} .ds-det summary:focus-visible{outline:2px solid #0969da;} .ds-icon{vertical-align:middle;} .ds-badge{display:inline-block;background:#48505a;color:#fff;font:11px Verdana,Geneva,sans-serif;padding:3px 6px;border-radius:3px;vertical-align:middle;} .ds-a{color:#0969da;text-decoration:none;} .ds-a:hover,.ds-a:focus-visible{text-decoration:underline;} .ds-a:active{color:#0550ae;} .ds-chip-link{display:inline-block;border-radius:10px;} .ds-chip{display:block;height:40px;width:auto;} .ds-chip-link:hover .ds-chip{opacity:.9;} .ds-chip-link:focus-visible{outline:2px solid #0969da;outline-offset:2px;} .ds-chip-link:active .ds-chip{opacity:.8;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Usual, Done With Care",
+    "overview": "The organization page is plain GitHub Markdown. GitHub's own chrome, type and colors carry the page; the project draws only four things: one mark, one module chip and one small icon tile per module, and the social preview cards. Everything is generated in code by `tools/generate.py` from `modules.json`. There is no banner, no illustration, no animation and no marketing block.\n\nThe page reads top to bottom: centered mark, the org name as H1, a one-line pitch, a jump row (Modules, Usage), a short intro, the generated module section (a heading per kind with that kind's linked chips, then one fold-out with the details), a usage HCL block, then a small disclaimer.",
+    "keyCharacteristics": [
+      "GitHub-native layout and type; no custom CSS is possible and none is imitated.",
+      "One mark: a square letter O of eight blocks on a crimson tile, the top-right block ochre.",
+      "One family: every module chip and icon tile has the same crimson ground; kinds are only headings.",
+      "Every graphic drawn in code; Tabler icons (MIT) are the only third-party art."
+    ],
+    "rules": [
+      {
+        "name": "The One Family Rule",
+        "body": "Every chip and tile is crimson with #f4f2ec strokes and labels; module kinds are headings in `modules.json`, never colors, and a new kind adds no new color.",
+        "section": "colors"
+      },
+      {
+        "name": "The Logo Owns Ochre Rule",
+        "body": "#e0a526 is the logo's top-right block and appears nowhere else.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "**Do** add modules and kinds through `modules.json` and regenerate; commit `assets/`, `profile/README.md` and `modules.json` together.",
+      "**Do** keep page text in GitHub's own type and colors so light and dark both work.",
+      "**Do** take new icons from Tabler (MIT), unmodified, into `tools/third_party/tabler-icons/`."
+    ],
+    "donts": [
+      "**Don't** add a banner, hero illustration, animation, badge row or marketing block.",
+      "**Don't** use Barlow outside module chips and social cards, and never as live page text.",
+      "**Don't** use Oracle or HashiCorp logos, icons, fonts or brand colors, and no AI-generated imagery.",
+      "**Don't** give module kinds their own colors, or use crimson or ochre for text or rules."
+    ]
+  }
+}

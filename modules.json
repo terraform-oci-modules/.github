@@ -1,0 +1,130 @@
+{
+  "topics": [
+    "terraform",
+    "terraform-module",
+    "opentofu",
+    "oci",
+    "oracle-cloud",
+    "oracle-cloud-infrastructure",
+    "infrastructure-as-code"
+  ],
+  "groups": [
+    {
+      "id": "network",
+      "label": "Networking"
+    },
+    {
+      "id": "compute",
+      "label": "Compute"
+    },
+    {
+      "id": "security",
+      "label": "Security"
+    },
+    {
+      "id": "storage",
+      "label": "Storage"
+    }
+  ],
+  "modules": [
+    {
+      "name": "vcn",
+      "group": "network",
+      "icon": "network",
+      "registry": true,
+      "cargo": "VCN, subnets, gateways, route tables, security lists, flow logs",
+      "topics": [
+        "networking",
+        "vcn",
+        "subnets",
+        "flow-logs"
+      ]
+    },
+    {
+      "name": "compute-instance",
+      "group": "compute",
+      "icon": "cpu",
+      "registry": true,
+      "cargo": "Compute instances, boot volumes, secondary VNICs",
+      "topics": [
+        "compute",
+        "compute-instance",
+        "virtual-machine"
+      ]
+    },
+    {
+      "name": "oke",
+      "group": "compute",
+      "icon": "packages",
+      "registry": true,
+      "cargo": "OKE clusters, node pools, virtual node pools, add-ons",
+      "topics": [
+        "kubernetes",
+        "oke",
+        "node-pools"
+      ]
+    },
+    {
+      "name": "load-balancer",
+      "group": "network",
+      "icon": "arrows-split",
+      "registry": false,
+      "cargo": "Load Balancer and Network Load Balancer",
+      "topics": [
+        "networking",
+        "load-balancer",
+        "network-load-balancer"
+      ]
+    },
+    {
+      "name": "iam",
+      "group": "security",
+      "icon": "shield-lock",
+      "registry": true,
+      "cargo": "Compartments, groups, dynamic groups, policies",
+      "topics": [
+        "security",
+        "iam",
+        "compartments",
+        "policies"
+      ]
+    },
+    {
+      "name": "vault",
+      "group": "security",
+      "icon": "lock-square-rounded",
+      "registry": true,
+      "cargo": "Vaults and KMS keys",
+      "topics": [
+        "security",
+        "vault",
+        "kms",
+        "encryption"
+      ]
+    },
+    {
+      "name": "secret",
+      "group": "security",
+      "icon": "key",
+      "registry": true,
+      "cargo": "Vault secrets",
+      "topics": [
+        "security",
+        "secrets",
+        "secrets-management"
+      ]
+    },
+    {
+      "name": "objectstorage-bucket",
+      "group": "storage",
+      "icon": "bucket",
+      "registry": true,
+      "cargo": "Object Storage buckets",
+      "topics": [
+        "storage",
+        "object-storage",
+        "bucket"
+      ]
+    }
+  ]
+}
