@@ -8,7 +8,7 @@ Per module repo:
   - security: secret scanning with push protection, Dependabot alerts and security updates,
     private vulnerability reporting
   - a "main" ruleset on the default branch: pull request required (no approvals, squash only),
-    linear history, the "Max TF pre-commit" check, no force pushes or deletion; repository admins
+    linear history, the "Max TF pre-commit" and three "Mock tests" checks, no force pushes or deletion; repository admins
     may bypass, so the release workflow can push its CHANGELOG commit
 The .github repo gets the same merge, feature, security and ruleset settings, without the
 required check (it has no CI).
@@ -23,7 +23,12 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORG = "terraform-oci-modules"
-REQUIRED_CHECK = "Max TF pre-commit"
+REQUIRED_CHECKS = [
+    "Max TF pre-commit",
+    "Mock tests (Terraform min)",
+    "Mock tests (Terraform latest)",
+    "Mock tests (OpenTofu latest)",
+]
 ADMIN_ROLE = 5  # GitHub's id for the built-in repository "admin" role
 
 REPO_SETTINGS = {
@@ -88,7 +93,7 @@ def ruleset(with_check):
     if with_check:
         rules.append({"type": "required_status_checks", "parameters": {
             "strict_required_status_checks_policy": False,
-            "required_status_checks": [{"context": REQUIRED_CHECK}],
+            "required_status_checks": [{"context": c} for c in REQUIRED_CHECKS],
         }})
     return {
         "name": "main",

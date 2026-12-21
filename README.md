@@ -55,5 +55,5 @@ Done from the command line:
   - squash merge only, commit title from the PR title (semantic-release reads it), branches deleted after merge
   - issues on; wiki, projects and discussions off
   - secret scanning with push protection, Dependabot alerts and security updates, private vulnerability reporting
-  - a `main` ruleset: pull request required (no approvals), linear history, the `Max TF pre-commit` check, no force push or deletion; repository admins can bypass, so the release workflow can push its CHANGELOG commit
+  - a `main` ruleset: pull request required (no approvals), linear history, the `Max TF pre-commit` check and the three `Mock tests` checks (Terraform min, Terraform latest, OpenTofu latest), no force push or deletion; repository admins can bypass, so the release workflow can push its CHANGELOG commit
 - **This profile:** push this repo as `terraform-oci-modules/.github`; GitHub shows `profile/README.md` on the organization page once it is public.
