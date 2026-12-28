@@ -13,6 +13,7 @@ One repository per OCI service, each small and focused enough to combine with th
 ### Compute
 
 - **[terraform-oci-compute-instance](https://github.com/terraform-oci-modules/terraform-oci-compute-instance)**: Compute instances, boot volumes, secondary VNICs
+- **[terraform-oci-instance-pool](https://github.com/terraform-oci-modules/terraform-oci-instance-pool)**: Compute instance pools, instance configurations, autoscaling, load balancer attachment
 - **[terraform-oci-oke](https://github.com/terraform-oci-modules/terraform-oci-oke)**: OKE clusters, node pools, virtual node pools, add-ons
 
 ### Security

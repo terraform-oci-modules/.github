@@ -55,6 +55,19 @@
       ]
     },
     {
+      "name": "instance-pool",
+      "group": "compute",
+      "icon": "stack-2",
+      "registry": true,
+      "cargo": "Compute instance pools, instance configurations, autoscaling, load balancer attachment",
+      "description": "Terraform and OpenTofu module for OCI Compute instance pools: instance configuration, autoscaling, load balancer attachment",
+      "topics": [
+        "compute",
+        "instance-pool",
+        "autoscaling"
+      ]
+    },
+    {
       "name": "oke",
       "group": "compute",
       "icon": "packages",
